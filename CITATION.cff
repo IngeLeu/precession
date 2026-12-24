@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these scripts, please cite this software archive and the accompanying manuscript."
+title: "MATLAB analysis code for outcome-dependent shifts in inhibitory phase preference during beta tACS"
+type: software
+authors:
+  - given-names: Zhou
+    family-names: Fang
+    affiliation: Maastricht University
+  - given-names: Sanne
+    family-names: ten Oever
+    affiliation: Maastricht University
+  - given-names: Alexander
+    family-names: Sack
+    affiliation: Maastricht University
+  - given-names: Inge
+    family-names: Leunissen
+    affiliation: Maastricht University
+version: 1.0.0
